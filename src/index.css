@@ -1,0 +1,52 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5efe3;
+}
+* {
+  box-sizing: border-box;
+}
+input,
+select,
+button,
+textarea {
+  font-family: 'Karla', sans-serif;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Hover behaviours ported from the design's style-hover attributes.
+   var(--accent) is set on the app root so accent-tinted hovers stay in sync. */
+.nav-link:hover {
+  color: #2a241c;
+}
+.icon-btn:hover {
+  color: var(--accent);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(60, 42, 24, 0.12);
+}
+.btn-accent:hover {
+  filter: brightness(0.92);
+}
+.btn-outline:hover {
+  border-color: #2a241c;
+}
+.link-row:hover {
+  border-color: #c9ba9d;
+}
+.upload:hover {
+  border-color: var(--accent);
+  color: #5c5344;
+}
